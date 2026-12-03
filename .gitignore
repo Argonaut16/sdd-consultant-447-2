@@ -1,0 +1,11 @@
+# Локальные секреты, окружения и служебные файлы
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+__pycache__/
+.DS_Store
+Thumbs.db
